@@ -20,11 +20,12 @@ export const navigation = [
   { label: "Contact", href: "/contact" },
 ];
 export const articlesFallback: Article[] = [
-  { title: "Why DBMS Matters: From File System Chaos to Organized Data Management", href: "https://medium.com/@tarun515/why-dbms-matters-from-file-system-chaos-to-organized-data-management-2b960575e103", source: "Medium", date: "2026-07-18" },
+  { title: "From Rule-Based Systems to Generative AI: The Evolution of Intelligent Applications", href: "https://medium.com/@tarun515/from-rule-based-systems-to-generative-ai-the-evolution-of-intelligent-applications-aff718d4abbb", source: "Medium" },
   { title: "Why Every Microservices Architecture Needs an API Gateway", href: "https://medium.com/@tarun515/why-every-microservices-architecture-needs-an-api-gateway-6527c0ca9beb", source: "Medium", date: "2026-07-01", summary: "The role of an API gateway in service-oriented systems." },
   { title: "From Microservices to Event-Driven Architecture: The Next Evolution in System Design", href: "https://medium.com/@tarun515/from-microservices-to-event-driven-architecture-the-next-evolution-in-system-design-0d3442a2e32b", source: "Medium", date: "2026-06-27", summary: "A discussion of moving beyond tightly coupled service interactions." },
   { title: "From Microservices Chaos to Clarity: How Observability Saves the Day", href: "https://medium.com/@tarun515/from-microservices-chaos-to-clarity-how-observability-saves-the-day-ac4076edb99e", source: "Medium", date: "2026-06-24", summary: "Using observability to understand distributed applications." },
   { title: "Evolution of System Design: From Three-Tier Architecture to Microservices", href: "https://medium.com/@tarun515/evolution-of-system-design-from-three-tier-architecture-to-microservices-55b72061ac85", source: "Medium", date: "2026-06-23" },
+  { title: "Why DBMS Matters: From File System Chaos to Organized Data Management", href: "https://medium.com/@tarun515/why-dbms-matters-from-file-system-chaos-to-organized-data-management-2b960575e103", source: "Medium", date: "2026-07-18" },
 ];
 export const projects: ProjectItem[] = [
   {

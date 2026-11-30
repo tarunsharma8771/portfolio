@@ -14,6 +14,7 @@ const articleDate = new Intl.DateTimeFormat("en-GB", {
 
 function getArticleCategory(title: string) {
   const normalizedTitle = title.toLowerCase();
+  if (normalizedTitle.includes("generative ai")) return "Artificial Intelligence";
   if (normalizedTitle.includes("dbms") || normalizedTitle.includes("database"))
     return "Database Systems";
   if (normalizedTitle.includes("event-driven"))

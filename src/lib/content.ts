@@ -15,7 +15,14 @@ function newestFirst<T extends { date?: string }>(items: T[]): T[] {
 
 export async function loadArticles() {
   const [cms, feed] = await Promise.all([getCmsArticles(), getMediumArticles()]);
-  return newestFirst(dedupeByHref([...cms, ...feed, ...articlesFallback]));
+  const articles = newestFirst(dedupeByHref([...cms, ...feed, ...articlesFallback]));
+  const featuredId = "aff718d4abbb";
+  const dbmsId = "2b960575e103";
+  return [
+    ...articles.filter(({ href }) => href.includes(featuredId)),
+    ...articles.filter(({ href }) => !href.includes(featuredId) && !href.includes(dbmsId)),
+    ...articles.filter(({ href }) => href.includes(dbmsId)),
+  ];
 }
 export async function loadVideos() {
   const [cms, feed] = await Promise.all([getCmsVideos(), getYouTubeVideos()]);
