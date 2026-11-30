@@ -9,7 +9,6 @@ export const site = {
   // Add verified profile URLs before publishing; never insert guessed handles.
   github: "",
   linkedin: "",
-  email: "tarun515@gmail.com",
 };
 export const navigation = [
   { label: "Home", href: "/" },

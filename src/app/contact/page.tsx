@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import { collaborationAreas, contactChannels } from "@/data/contact";
 import { site } from "@/data/site";
+import EnquiryForm from "./EnquiryForm";
 
 export const metadata: Metadata = { title: "Contact" };
 
@@ -29,14 +30,6 @@ export default function Contact() {
               conversations about projects that connect universities with
               industry.
             </p>
-            {site.email && (
-              <a
-                className="text-link contact-email"
-                href={`mailto:${site.email}`}
-              >
-                {site.email}
-              </a>
-            )}
           </div>
           <div className="contact-orbit" aria-hidden="true">
             <div className="orbit-ring" />
@@ -58,6 +51,16 @@ export default function Contact() {
           </div>
         </div>
       </header>
+
+      <section className="contact-section contact-enquiry" aria-labelledby="enquiry">
+        <div className="container contact-enquiry-layout">
+          <div>
+            <h2 id="enquiry">Send an enquiry</h2>
+            <p>For academic opportunities, student questions, industry partnerships, and technical advisory.</p>
+          </div>
+          <EnquiryForm topics={collaborationAreas.map(({ title, enquiryType }) => enquiryType ?? title).concat("Other")} />
+        </div>
+      </section>
 
       <section className="contact-section" aria-labelledby="collaboration">
         <div className="container">
@@ -88,15 +91,13 @@ export default function Contact() {
                   className="contact-channel"
                   key={name}
                   href={href}
-                  target={name === "Email" ? undefined : "_blank"}
-                  rel={name === "Email" ? undefined : "noopener noreferrer"}
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   <Icon size={20} aria-hidden="true" />
                   <strong>
                     {name}
-                    {name !== "Email" && (
-                      <ArrowUpRight size={13} aria-hidden="true" />
-                    )}
+                    <ArrowUpRight size={13} aria-hidden="true" />
                   </strong>
                   <span>{description}</span>
                 </a>

@@ -1409,7 +1409,72 @@ a.contact-channel:hover { border-color: #315a93; }
 .videos-coming-soon .container > p:not(.eyebrow) { margin: 0 0 10px; }
 .contact-hero-inner { grid-template-columns: minmax(0, 1fr) minmax(140px, 0.45fr); gap: 20px; }
 .contact-hero-inner > div:first-child > p:not(.eyebrow) { max-width: 56ch; margin: 0; }
-.contact-email { margin-top: 12px; }
+.contact-enquiry { border-bottom: 1px solid var(--line); }
+.contact-enquiry-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+  gap: 24px;
+}
+.contact-form {
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.contact-form fieldset {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+.contact-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.contact-form label { display: block; font-weight: 600; }
+.contact-form :is(input:not([type="hidden"]), select, textarea) {
+  display: block;
+  width: 100%;
+  padding: 9px 10px;
+  margin-top: 4px;
+  border: 1px solid #aebbd1;
+  border-radius: 5px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  font-weight: 400;
+}
+.contact-form textarea { resize: vertical; }
+.contact-form button { justify-self: start; }
+.contact-form button:disabled { opacity: .65; cursor: not-allowed; }
+.contact-form p { margin: 12px 0 0; }
+.contact-form label small {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-weight: 400;
+}
+.contact-form-success {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding: 14px;
+  border: 1px solid #83b69a;
+  border-radius: 6px;
+  background: #edf8f0;
+  color: #174b32;
+}
+.contact-form-success svg { flex-shrink: 0; }
+.contact-form-success p { margin: 3px 0 0; }
+@media (max-width: 700px) {
+  .contact-enquiry-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 440px) {
+  .contact-form-row { grid-template-columns: 1fr; }
+}
 .contact-opportunity-grid h3 { font-size: 18px; }
 .contact-opportunity-grid p, .contact-channel span { font-size: 14px; }
 .contact-channel-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); }

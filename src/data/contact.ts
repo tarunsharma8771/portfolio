@@ -4,7 +4,7 @@ import {
   Github,
   GraduationCap,
   Linkedin,
-  Mail,
+  Handshake,
   UsersRound,
 } from "lucide-react";
 import { site } from "@/data/site";
@@ -18,9 +18,15 @@ export const collaborationAreas = [
   },
   {
     title: "Student mentoring",
+    enquiryType: "Student questions and mentoring",
     description:
       "Project guidance, technical development, and engineering practice.",
     icon: UsersRound,
+  },
+  {
+    title: "Industry partnerships",
+    description: "Industry-sponsored student projects and collaboration with university teams.",
+    icon: Handshake,
   },
   {
     title: "Technology consulting",
@@ -31,12 +37,6 @@ export const collaborationAreas = [
 ];
 
 export const contactChannels = [
-  {
-    name: "Email",
-    href: site.email ? `mailto:${site.email}` : "",
-    description: "Academic enquiries and student questions",
-    icon: Mail,
-  },
   {
     name: "LinkedIn",
     href: site.linkedin,
